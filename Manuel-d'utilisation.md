@@ -1,4 +1,4 @@
-Cinephoria est une application web pour un réseau de cinéma présent en France et en Belgique. Il permet de faire une réservation pour une séance pour les utilisateurs mais également de faire la gestion de ces cinémas par les employés et administrateurs.
+Cinephoria est une application web pour un réseau de cinéma présent en France et en Belgique. Elle permet de faire une réservation pour une séance pour les utilisateurs mais également de faire la gestion de ces cinémas par les employés et administrateurs.
 
 ## Parties
 
