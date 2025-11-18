@@ -8,7 +8,6 @@ This application use Angular 18 and API Nest.JS (for know prerequisites go to RE
 
 * In back-end:
 
-![image](https://github.com/user-attachments/assets/85b8d7b3-8189-4284-9d75-4d279d5807ef)
 <img width="1183" height="183" alt="Capture d’écran 2025-11-18 à 13 27 57" src="https://github.com/user-attachments/assets/1e5fe5d7-2b1f-43d7-bce6-c7b3dc241265" />
 
 
