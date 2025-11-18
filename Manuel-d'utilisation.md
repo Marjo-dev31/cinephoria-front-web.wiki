@@ -19,6 +19,10 @@ Les différentes pages sont:
 
 * Réservation: Affiche un formulaire de recherche de séance. Une fois le cinéma, le film et le nombre de places sélectionnées, la page affiche les séances disponibles. Au click sur une séance, il est possible de choisir sa place. Le total est mis a jour en fonction du nombre de place et de la qualité de la séance. Il faut coche les 2 checkboxs pour cliquer sur valider la réservation qui va afficher une modal de paiement (mock).
 
+* Se connecter: Affiche un formulaire de connexion où il. faut renseigner son email et son mot de passe. Au click sur le lien _"Cliquez--ici"_ redirige vers le formulaire d'inscription.
+
+* Contact: 
+
 
 
 
