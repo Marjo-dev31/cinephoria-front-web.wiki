@@ -2,7 +2,7 @@ Cinephoria est une application web pour un réseau de cinéma présent en France
 
 ## Parties
 
-Il y a 2 parties:
+Il y a 3 parties:
 * le front-office (pour tous les visiteurs)
 * le back-office pour la gestion (pour les administrateurs et employés)
 * l'espace personnel user (pour les visiteurs devenus utilisateurs)
